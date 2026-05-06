@@ -1,0 +1,34 @@
+[project]
+name = "invoiceflow-api"
+version = "1.0.0"
+description = "A FastAPI invoice processing API that imports Excel data and generates invoice PDFs."
+requires-python = ">=3.11"
+dependencies = [
+    "fastapi==0.115.6",
+    "uvicorn[standard]==0.34.0",
+    "sqlalchemy==2.0.36",
+    "pydantic==2.10.4",
+    "pydantic-settings==2.7.0",
+    "email-validator==2.2.0",
+    "python-multipart==0.0.20",
+    "openpyxl==3.1.5",
+    "reportlab==4.2.5",
+    "python-jose[cryptography]==3.3.0",
+    "passlib[bcrypt]==1.7.4",
+    "psycopg[binary]==3.2.3",
+    "alembic==1.14.0",
+]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+pythonpath = ["."]
+
+[tool.ruff]
+line-length = 120
+
+[tool.ruff.lint]
+select = ["E", "F", "I", "B"]
+ignore = ["E501"]
+
+[tool.black]
+line-length = 120

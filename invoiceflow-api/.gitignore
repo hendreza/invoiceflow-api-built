@@ -1,0 +1,16 @@
+__pycache__/
+*.py[cod]
+*.db
+*.sqlite
+.venv/
+.env
+.pytest_cache/
+.ruff_cache/
+.mypy_cache/
+htmlcov/
+.coverage
+storage/uploads/*
+storage/generated_pdfs/*
+!storage/uploads/.gitkeep
+!storage/generated_pdfs/.gitkeep
+.DS_Store
